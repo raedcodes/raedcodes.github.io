@@ -39,11 +39,11 @@ export interface SkillGroup {
 export const skillGroups: SkillGroup[] = [
   {
     label: "Backend",
-    items: ["Laravel", "PHP", "Node.js", "Express.js", "Python", "RESTful APIs", "Filament", "Redis", "Spatie packages"],
+    items: ["Laravel", "PHP", "Node.js", "Express.js", "NestJS", "Python", "RESTful APIs", "Filament", "Redis", "Spatie packages"],
   },
   {
     label: "Frontend",
-    items: ["React", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"],
+    items: ["React", "Next.js", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"],
   },
   {
     label: "Databases & Cloud",
