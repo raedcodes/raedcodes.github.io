@@ -39,23 +39,64 @@ export interface SkillGroup {
 export const skillGroups: SkillGroup[] = [
   {
     label: "Backend",
-    items: ["Laravel", "PHP", "Node.js", "Express.js", "NestJS", "Python", "RESTful APIs", "Filament", "Redis", "Spatie packages"],
+    items: [
+      "Laravel",
+      "PHP",
+      "Node.js",
+      "Express.js",
+      "NestJS",
+      "Python",
+      "RESTful APIs",
+      "Filament",
+      "Redis",
+      "Spatie packages",
+    ],
   },
   {
     label: "Frontend",
-    items: ["React", "Next.js", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"],
+    items: [
+      "React",
+      "Next.js",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
+    ],
   },
   {
     label: "Databases & Cloud",
-    items: ["MySQL", "MongoDB", "AWS", "Docker", "Render", "Firebase", "Cloudflare"],
+    items: [
+      "MySQL",
+      "MongoDB",
+      "AWS",
+      "Docker",
+      "Render",
+      "Firebase",
+      "Cloudflare",
+    ],
   },
   {
     label: "Integrations & Tools",
-    items: ["Shopify APIs", "Git", "Postman", "Sentry", "Jira", "Claude AI", "ChatGPT"],
+    items: [
+      "Shopify APIs",
+      "Git",
+      "Postman",
+      "Sentry",
+      "Jira",
+      "Claude AI",
+      "ChatGPT",
+    ],
   },
   {
     label: "Practices",
-    items: ["MVC", "OOP", "SOLID Principles", "Design Patterns", "Performance Optimization", "AI-assisted Development"],
+    items: [
+      "MVC",
+      "OOP",
+      "SOLID Principles",
+      "Design Patterns",
+      "Performance Optimization",
+      "AI-assisted Development",
+    ],
   },
 ];
 
@@ -117,8 +158,16 @@ export interface EducationItem {
 }
 
 export const education: EducationItem[] = [
-  { program: "Full Stack Development Bootcamp", school: "Codi Tech", period: "April 2019 – November 2019" },
-  { program: "BE in Communications & Electronics Engineering", school: "Beirut Arab University", period: "2013 – 2018" },
+  {
+    program: "Full Stack Development Bootcamp",
+    school: "Codi Tech",
+    period: "April 2019 – November 2019",
+  },
+  {
+    program: "BE in Communications & Electronics Engineering",
+    school: "Beirut Arab University",
+    period: "2013 – 2018",
+  },
 ];
 
 export interface ProjectItem {
@@ -151,7 +200,13 @@ export const projects: ProjectItem[] = [
     id: "inner-peace",
     name: "Inner Peace",
     subtitle: "Bilingual Mental-Wellness Platform with AI-Guided Support",
-    tech: ["React", "Vite", "Tailwind CSS v4", "Netlify Functions", "Google Gemini"],
+    tech: [
+      "React",
+      "Vite",
+      "Tailwind CSS v4",
+      "Netlify Functions",
+      "Google Gemini",
+    ],
     link: "https://innerpeace-guide.netlify.app/",
     points: [
       "Built a bilingual (English/Arabic, full RTL) AI-guided check-in flow: 15+ common situations resolve instantly from pre-written responses, while free-text input routes to a rate-limited Gemini serverless function under a safety-constrained system prompt (no diagnosis, automatic escalation on urgent language)",
@@ -163,8 +218,17 @@ export const projects: ProjectItem[] = [
   {
     id: "form-pilot",
     name: "Form Pilot",
-    subtitle: "AI Agent That Turns Natural-Language Descriptions into Real Google Forms",
-    tech: ["Python", "FastAPI", "Pydantic", "Gemini API", "Google Forms API", "OAuth 2.0", "Playwright"],
+    subtitle:
+      "AI Agent That Turns Natural-Language Descriptions into Real Google Forms",
+    tech: [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "Gemini API",
+      "Google Forms API",
+      "OAuth 2.0",
+      "Playwright",
+    ],
     linkNote: "Live demo / repo link to be added",
     points: [
       "Architected a multi-step LLM agent, not a single-prompt wrapper — separate clarification, design, edit, and quality-check stages, each with its own Pydantic schema; every model response is validated and automatically retried on schema failure before it's used",
@@ -172,6 +236,32 @@ export const projects: ProjectItem[] = [
       "Built a live, editable form preview — retitle, retype, reorder, duplicate, or delete any question via chat or by hand — with undo/redo spanning both manual and AI-driven edits",
       "Shipped multilingual generation (English/Arabic/French) with automatic RTL layout and selectable tone, plus an AI quality-check panel with clarity scoring and one-click fixes",
       "Integrated real Google Forms creation via OAuth 2.0 and the Forms API v1 (not a mockup); verified the full chat/edit/undo/create flow end-to-end with automated Playwright browser tests, which caught a mobile CSS overflow bug that was fixed and re-verified",
+    ],
+  },
+  {
+    id: "foofood",
+    name: "FooFood",
+    subtitle:
+      "Full-Stack Food Ordering Platform — REST API, Admin Panel & Next.js Storefront",
+    tech: [
+      "Laravel 12",
+      "PHP 8.3",
+      "Filament v3",
+      "MySQL",
+      "Sanctum",
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Docker",
+    ],
+    link: "https://foofood-app-brown.vercel.app",
+    // linkNote: "API: foofood-api-production.up.railway.app · Repo: github.com/raedcodes/foofood-app",
+    points: [
+      "Built solo, end-to-end: a Laravel 12 REST API with a Filament v3 admin back office (order lifecycle, moderated reviews, sales reporting) on the backend, paired with a separate Next.js 16 storefront consuming it over Sanctum token auth",
+      "Engineered defense-in-depth on writes — the server always re-prices from the DB and never trusts client-supplied prices, FK-aware guards prevent orphaning orders/reviews on delete, and uploaded images are re-encoded server-side to strip EXIF/GPS metadata",
+      "Modeled money as fixed-precision strings (bcadd) on the backend and integer cents on the frontend end-to-end, eliminating float-precision bugs across the stack",
+      "Designed safe, non-idempotent order submission on the frontend: a failed submit resolves to confirmed success, confirmed failure, or unknown, with unknown blocking resubmission instead of risking a duplicate order",
+      "Shipped an SEO-friendly storefront (ISR-refreshed static catalog pages, JSON-LD product data, real 404s) backed by 139 backend tests (Pest/PHPUnit) and 119 frontend tests (Vitest), and containerized the API with FrankenPHP for real concurrent request handling in production",
     ],
   },
 ];

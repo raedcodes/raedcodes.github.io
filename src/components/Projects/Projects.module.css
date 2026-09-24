@@ -84,10 +84,16 @@
   margin-top: 1px;
 }
 
-.linkNote {
+.footer {
   margin-top: 32px;
   padding-top: 20px;
   border-top: 1px solid var(--border-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linkNote {
   font-size: 13.5px;
   color: var(--text-faint);
   font-family: var(--font-mono);
@@ -95,9 +101,7 @@
 
 .link {
   display: inline-flex;
-  margin-top: 32px;
-  padding-top: 20px;
-  border-top: 1px solid var(--border-soft);
+  align-self: flex-start;
   font-size: 13.5px;
   font-weight: 600;
   color: var(--accent);

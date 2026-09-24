@@ -40,12 +40,15 @@ export default function Projects() {
                 ))}
               </div>
 
-              {project.link ? (
-                <a className={styles.link} href={project.link} target="_blank" rel="noreferrer">
-                  Live site →
-                </a>
-              ) : (
-                project.linkNote && <div className={styles.linkNote}>// {project.linkNote}</div>
+              {(project.link || project.linkNote) && (
+                <div className={styles.footer}>
+                  {project.link && (
+                    <a className={styles.link} href={project.link} target="_blank" rel="noreferrer">
+                      Live site →
+                    </a>
+                  )}
+                  {project.linkNote && <div className={styles.linkNote}>// {project.linkNote}</div>}
+                </div>
               )}
             </article>
           </Reveal>
