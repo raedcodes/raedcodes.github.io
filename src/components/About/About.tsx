@@ -5,7 +5,11 @@ import { profile, education } from "../../data/resume";
 
 export default function About() {
   return (
-    <Section id="about" eyebrow="About" title="Backend-first, full-stack capable">
+    <Section
+      id="about"
+      eyebrow="About"
+      title="Backend-first, full-stack capable"
+    >
       <div className={styles.grid}>
         <Reveal>
           <p className={styles.summary}>{profile.summary}</p>
@@ -19,7 +23,9 @@ export default function About() {
             </div>
             <div className={styles.fact}>
               <span className={styles.factLabel}>Focus</span>
-              <span className={styles.factValue}>Laravel &amp; PHP backend systems</span>
+              <span className={styles.factValue}>
+                PHP Laravel &amp; Node.js backend systems
+              </span>
             </div>
             {education.map((e) => (
               <div className={styles.fact} key={e.program}>

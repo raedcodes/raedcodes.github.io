@@ -25,10 +25,10 @@ export const profile: Profile = {
   github: "https://github.com/RaedElNABOULSI",
   resumeUrl: "/Raed_Nabulsi_Resume.pdf",
   positioning:
-    "I design and ship scalable Laravel APIs and backend systems — from database architecture to production performance.",
+    "I design and ship scalable APIs and backend systems — from database architecture to production performance.",
   summary:
-    "Backend-focused Full-Stack Laravel Developer with 5+ years of experience designing scalable web applications, RESTful APIs, CMS platforms, and e-commerce integrations using Laravel, PHP, React, MySQL, Redis, and Docker. Skilled in backend architecture (MVC, OOP, SOLID), database design, performance optimization, and Laravel Filament admin panels. Leverages AI-assisted development tools to boost productivity while maintaining clean, maintainable code.",
-  heroTech: ["Laravel", "PHP", "MySQL", "Redis", "React", "Docker"],
+    "Backend-focused Full-Stack Laravel Developer with 5+ years of experience designing scalable web applications, RESTful APIs, CMS platforms, and e-commerce integrations using Laravel, PHP, React, MySQL, Redis, Node.js, and Docker. Skilled in backend architecture (MVC, OOP, SOLID), database design, performance optimization, and Laravel Filament admin panels. Leverages AI-assisted development tools to boost productivity while maintaining clean, maintainable code.",
+  heroTech: ["Laravel", "PHP", "MySQL", "Redis", "React", "Docker", "Node.js"],
 };
 
 export interface SkillGroup {
@@ -73,6 +73,10 @@ export const skillGroups: SkillGroup[] = [
       "Render",
       "Firebase",
       "Cloudflare",
+      "Railway",
+      "Vercel",
+      "Netlify",
+      "Heroku",
     ],
   },
   {
@@ -83,6 +87,8 @@ export const skillGroups: SkillGroup[] = [
       "Postman",
       "Sentry",
       "Jira",
+      "Trello",
+      "ClickUp",
       "Claude AI",
       "ChatGPT",
     ],
@@ -269,5 +275,5 @@ export const projects: ProjectItem[] = [
 export const contact = {
   heading: "Let's build something reliable.",
   blurb:
-    "Open to backend and full-stack Laravel opportunities, remote-friendly. The fastest way to reach me is email.",
+    "Open to backend and full-stack opportunities, remote-friendly. The fastest way to reach me is email.",
 };
