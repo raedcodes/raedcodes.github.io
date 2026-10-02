@@ -245,10 +245,10 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
-    id: "foofood",
-    name: "FooFood",
+    id: "everythinglb",
+    name: "EverythingLB",
     subtitle:
-      "Full-Stack Food Ordering Platform — REST API, Admin Panel & Next.js Storefront",
+      "Full-Stack E-commerce Backend & Admin Panel — REST API & Next.js Storefront",
     tech: [
       "Laravel 12",
       "PHP 8.3",
@@ -260,14 +260,13 @@ export const projects: ProjectItem[] = [
       "TypeScript",
       "Docker",
     ],
-    link: "https://foofood-app-brown.vercel.app",
-    // linkNote: "API: foofood-api-production.up.railway.app · Repo: github.com/raedcodes/foofood-app",
+    link: "https://everythinglb.vercel.app/",
     points: [
-      "Built solo, end-to-end: a Laravel 12 REST API with a Filament v3 admin back office (order lifecycle, moderated reviews, sales reporting) on the backend, paired with a separate Next.js 16 storefront consuming it over Sanctum token auth",
-      "Engineered defense-in-depth on writes — the server always re-prices from the DB and never trusts client-supplied prices, FK-aware guards prevent orphaning orders/reviews on delete, and uploaded images are re-encoded server-side to strip EXIF/GPS metadata",
-      "Modeled money as fixed-precision strings (bcadd) on the backend and integer cents on the frontend end-to-end, eliminating float-precision bugs across the stack",
-      "Designed safe, non-idempotent order submission on the frontend: a failed submit resolves to confirmed success, confirmed failure, or unknown, with unknown blocking resubmission instead of risking a duplicate order",
-      "Shipped an SEO-friendly storefront (ISR-refreshed static catalog pages, JSON-LD product data, real 404s) backed by 139 backend tests (Pest/PHPUnit) and 119 frontend tests (Vitest), and containerized the API with FrankenPHP for real concurrent request handling in production",
+      "Built solo, end-to-end: a versioned Laravel 12 REST API (/api/v1) with a Filament v3 admin back office — order workflow with valid-transition guards, manual phone-in orders, review moderation, sales reporting — paired with a separate Next.js 16 storefront over Sanctum token auth",
+      "Modeled a general-store catalog (furniture, electronics, clothing) with New/Pre-Owned condition filtering surfaced consistently across the admin panel and API, plus a multi-image product gallery with hover-to-magnify and pinch-to-zoom/pan on mobile",
+      "Engineered defense-in-depth on writes — the server always re-prices orders from the DB and never trusts client-supplied prices, and every image upload is re-encoded server-side to strip EXIF/GPS metadata",
+      "Shipped a feature flag that fully toggles customer accounts (login, registration, password reset, order history, favorites) off to run the store guest-only, plus safe non-idempotent checkout that distinguishes confirmed failure from unknown outcome to prevent silent duplicate orders",
+      "Diagnosed and fixed real production failures by tracing root causes — intermittent timeouts from Laravel's dev server (replaced with FrankenPHP), broken admin styling from a skipped build step, mixed-content errors behind the HTTPS proxy, and missing PHP extensions in the Docker image; backed by 172 backend tests (PHPUnit) and 144 frontend tests (Vitest)",
     ],
   },
 ];
