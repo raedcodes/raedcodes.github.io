@@ -8,13 +8,6 @@ export default function Hero() {
     <section id="top" className={styles.hero}>
       <div className={styles.glow} aria-hidden="true" />
       <div className="container">
-        <Reveal>
-          <span className={styles.eyebrow}>
-            <span className={styles.dot} />
-            Open to backend &amp; full-stack Laravel roles
-          </span>
-        </Reveal>
-
         <Reveal delay={60}>
           <h1 className={styles.name}>{profile.name}</h1>
           <p className={styles.title}>

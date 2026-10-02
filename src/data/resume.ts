@@ -17,7 +17,7 @@ export interface Profile {
 
 export const profile: Profile = {
   name: "Raed Nabulsi",
-  title: "Full-Stack Developer (Backend-Focused, Laravel)",
+  title: "Full-Stack Developer",
   location: "Lebanon",
   email: "raedelnaboulsi@gmail.com",
   phone: "+961 70 514 137",
