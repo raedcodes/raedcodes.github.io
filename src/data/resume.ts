@@ -22,7 +22,7 @@ export const profile: Profile = {
   email: "raedelnaboulsi@gmail.com",
   phone: "+961 70 514 137",
   linkedin: "https://linkedin.com/in/raedelnaboulsi",
-  github: "https://github.com/RaedElNABOULSI",
+  github: "https://github.com/raedcodes",
   resumeUrl: "/Raed_Nabulsi_Resume.pdf",
   positioning:
     "I design and ship scalable APIs and backend systems — from database architecture to production performance.",
